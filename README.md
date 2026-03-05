@@ -1,28 +1,36 @@
 # Corporate-Landing-Page
 A Fully Responsive Corporate Landing Page using HTML and CSS
-Requirements:
-Use pure HTML and CSS only
-(No JavaScript, frameworks, libraries, or external CSS tools)
 
-The page must include:
 
-Hero section
+The page  includes:
 
-Features grid
 
-Testimonials carousel (CSS-only implementation)
+* Hero section
 
-Pricing cards
 
-Footer
+* Features grid
 
-The design must be fully responsive and work seamlessly across:
 
-Mobile
+* Testimonials carousel (CSS-only implementation)
 
-Tablet
 
-Desktop
+* Pricing cards
 
-Ensure clean structure, semantic HTML, maintainable CSS, and proper layout techniques (Flexbox/Grid).
+
+* Footer
+
+
+The design is fully responsive and work seamlessly across:
+
+
+* Mobile
+
+
+* Tablet
+
+
+* Desktop
+
+
+Ensures clean structure, semantic HTML, maintainable CSS, and proper layout techniques (Flexbox/Grid).
 
